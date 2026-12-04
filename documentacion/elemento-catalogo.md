@@ -1,6 +1,6 @@
 # Catálogos de SISGPLAN (`elemento-catalogo`)
 
-La colección general de catálogos: **todos los catálogos en una sola colección**, `elemento_catalogo` (un documento por elemento). Hoy la usan las iniciativas de inversión: procesos, sectores, programas, productos, regiones, departamentos, municipios, riesgos, etc. Por ahora se cargan los de Identificación y Preparación. El campo `catalogo` dice a cuál pertenece cada elemento.
+La colección general de catálogos: **todos los catálogos en una sola colección**, `elemento_catalogo` (un documento por elemento). Hoy la usan las iniciativas para proyectos de inversión: procesos, sectores, programas, productos, regiones, departamentos, municipios, riesgos, etc. Por ahora se cargan los de Identificación y Preparación. El campo `catalogo` dice a cuál pertenece cada elemento.
 
 Se eligió una sola colección porque todos los catálogos tienen la misma forma (código, nombre, padre y, si hace falta, una descripción). Así, un catálogo nuevo no necesita un módulo nuevo: basta con cargar sus elementos. Es el mismo modelo de Parámetros (OAS), así que pasarlos allá después es directo.
 

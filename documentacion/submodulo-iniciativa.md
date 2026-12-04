@@ -1,6 +1,6 @@
-# Submódulos de las iniciativas de inversión (`submodulo-iniciativa`) y estados de submódulo (`estado-submodulo`)
+# Submódulos de las iniciativas para proyectos de inversión (`submodulo-iniciativa`) y estados de submódulo (`estado-submodulo`)
 
-Las usa el mid (`/v1/iniciativa-inversion`) para las iniciativas de inversión formuladas con plantillas de Construcción.
+Las usa el mid (`/v1/iniciativa-inversion`) para las iniciativas formuladas con plantillas de Construcción.
 
 ## `submodulo_iniciativa`
 
