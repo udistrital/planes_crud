@@ -3288,27 +3288,6 @@
             }
         },
         "/periodo-seguimiento-iniciativas/{id}": {
-            "get": {
-                "operationId": "PeriodoSeguimientoIniciativasController_get",
-                "parameters": [
-                    {
-                        "name": "id",
-                        "required": true,
-                        "in": "path",
-                        "schema": {
-                            "type": "string"
-                        }
-                    }
-                ],
-                "responses": {
-                    "200": {
-                        "description": ""
-                    }
-                },
-                "tags": [
-                    "periodo-seguimiento-iniciativas"
-                ]
-            },
             "put": {
                 "operationId": "PeriodoSeguimientoIniciativasController_put",
                 "parameters": [
@@ -3333,84 +3312,6 @@
                 },
                 "responses": {
                     "200": {
-                        "description": ""
-                    }
-                },
-                "tags": [
-                    "periodo-seguimiento-iniciativas"
-                ]
-            },
-            "delete": {
-                "operationId": "PeriodoSeguimientoIniciativasController_delete",
-                "parameters": [
-                    {
-                        "name": "id",
-                        "required": true,
-                        "in": "path",
-                        "schema": {
-                            "type": "string"
-                        }
-                    }
-                ],
-                "responses": {
-                    "200": {
-                        "description": ""
-                    }
-                },
-                "tags": [
-                    "periodo-seguimiento-iniciativas"
-                ]
-            }
-        },
-        "/periodo-seguimiento-iniciativas/buscar-unidad/{unidadId}": {
-            "get": {
-                "operationId": "PeriodoSeguimientoIniciativasController_buscarRegistrosPorUnidad",
-                "parameters": [
-                    {
-                        "name": "unidadId",
-                        "required": true,
-                        "in": "path",
-                        "schema": {
-                            "type": "string"
-                        }
-                    }
-                ],
-                "responses": {
-                    "200": {
-                        "description": ""
-                    }
-                },
-                "tags": [
-                    "periodo-seguimiento-iniciativas"
-                ]
-            }
-        },
-        "/periodo-seguimiento-iniciativas/buscar-unidad-planes/{numeroCaso}": {
-            "post": {
-                "operationId": "PeriodoSeguimientoIniciativasController_buscarRegistrosPorUnidad_Plan",
-                "parameters": [
-                    {
-                        "name": "numeroCaso",
-                        "required": true,
-                        "in": "path",
-                        "description": "Numero de caso para buscar registros",
-                        "schema": {
-                            "type": "number"
-                        }
-                    }
-                ],
-                "requestBody": {
-                    "required": true,
-                    "content": {
-                        "application/json": {
-                            "schema": {
-                                "$ref": "#/components/schemas/PeriodoSeguimientoIniciativasDto"
-                            }
-                        }
-                    }
-                },
-                "responses": {
-                    "201": {
                         "description": ""
                     }
                 },

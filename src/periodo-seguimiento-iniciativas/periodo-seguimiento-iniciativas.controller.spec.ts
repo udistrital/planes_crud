@@ -8,10 +8,14 @@ describe('PeriodoSeguimientoIniciativasController', () => {
   beforeEach(async () => {
     const module: TestingModule = await Test.createTestingModule({
       controllers: [PeriodoSeguimientoIniciativasController],
-      providers: [{ provide: PeriodoSeguimientoIniciativasService, useValue: {} }],
+      providers: [
+        { provide: PeriodoSeguimientoIniciativasService, useValue: {} },
+      ],
     }).compile();
 
-    controller = module.get<PeriodoSeguimientoIniciativasController>(PeriodoSeguimientoIniciativasController);
+    controller = module.get<PeriodoSeguimientoIniciativasController>(
+      PeriodoSeguimientoIniciativasController,
+    );
   });
 
   it('should be defined', () => {

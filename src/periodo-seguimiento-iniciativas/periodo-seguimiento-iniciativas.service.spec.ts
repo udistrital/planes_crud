@@ -1,17 +1,21 @@
-import { Test, TestingModule } from '@nestjs/testing';
 import { getModelToken } from '@nestjs/mongoose';
+import { Test, TestingModule } from '@nestjs/testing';
 import { PeriodoSeguimientoIniciativasService } from './periodo-seguimiento-iniciativas.service';
 import { PeriodoSeguimientoIniciativas } from './schemas/periodo-seguimiento-iniciativas.schema';
 
 describe('PeriodoSeguimientoIniciativasService', () => {
   let service: PeriodoSeguimientoIniciativasService;
   let find: jest.Mock;
-  let exec: jest.Mock;
+  let sort: jest.Mock;
+  let validate: jest.Mock;
+  let findByIdAndUpdate: jest.Mock;
 
   beforeEach(async () => {
-    exec = jest.fn();
-    find = jest.fn().mockReturnValue({
-      sort: jest.fn().mockReturnValue({ exec }),
+    sort = jest.fn().mockReturnValue({ exec: jest.fn().mockResolvedValue([]) });
+    find = jest.fn().mockReturnValue({ sort });
+    validate = jest.fn().mockResolvedValue(undefined);
+    findByIdAndUpdate = jest.fn().mockReturnValue({
+      exec: jest.fn().mockResolvedValue({ _id: 'p1', activo: false }),
     });
 
     const module: TestingModule = await Test.createTestingModule({
@@ -19,52 +23,54 @@ describe('PeriodoSeguimientoIniciativasService', () => {
         PeriodoSeguimientoIniciativasService,
         {
           provide: getModelToken(PeriodoSeguimientoIniciativas.name),
-          useValue: { find },
+          useValue: { find, validate, findByIdAndUpdate },
         },
       ],
     }).compile();
 
-    service = module.get<PeriodoSeguimientoIniciativasService>(PeriodoSeguimientoIniciativasService);
-  });
-
-  it('should be defined', () => {
-    expect(service).toBeDefined();
-  });
-
-  it('busca el caso 3 sin expresiones regulares sobre el JSON serializado', async () => {
-    exec.mockResolvedValue([
-      {
-        _id: 'registro-coincidente',
-        unidades_interes:
-          '[{"Id":7,"Nombre":"RECTORIA"},{"Id":272,"Nombre":"FACULTAD DE CIENCIAS DE LA SALUD"}]',
-        planes_interes:
-          '[{"_id":"plan-2027","nombre":"Plan de Acción 2027"}]',
-      },
-      {
-        _id: 'registro-no-coincidente',
-        unidades_interes:
-          '[{"Id":42,"Nombre":"CATEDRA UNESCO EN DESARROLLO DEL NINO"}]',
-        planes_interes:
-          '[{"_id":"plan-2027","nombre":"Plan de Acción 2027"}]',
-      },
-    ]);
-
-    const resultado = await service.obtenerRegistrosExistencia(
-      {
-        unidades_interes:
-          '[{"Id":272,"Nombre":"FACULTAD DE CIENCIAS DE LA SALUD"}]',
-        periodo_id: '49',
-        tipo_seguimiento_id: '6260e975ebe1e6498f7404ee',
-      } as any,
-      3,
+    service = module.get<PeriodoSeguimientoIniciativasService>(
+      PeriodoSeguimientoIniciativasService,
     );
+  });
 
-    expect(find).toHaveBeenCalledWith({
-      periodo_id: '49',
-      tipo_seguimiento_id: '6260e975ebe1e6498f7404ee',
-      activo: true,
-      nueva_estructura: true,
+  it('lista con los filtros genéricos, como los pide el mid', async () => {
+    await service.getAll({
+      query: 'tipo_seguimiento_id:6b08ffbe542b3dbdf40538cd,activo:true',
+      sortby: 'fecha_modificacion',
+      order: 'desc',
+    } as any);
+
+    expect(find).toHaveBeenCalledWith(
+      { tipo_seguimiento_id: '6b08ffbe542b3dbdf40538cd', activo: 'true' },
+      {},
+      { skip: 0 },
+    );
+    expect(sort).toHaveBeenCalledWith([['fecha_modificacion', -1]]);
+  });
+
+  it('actualiza el registro completo con la fecha de modificación del servidor', async () => {
+    const registro = {
+      _id: 'p1',
+      activo: false,
+      unidades_interes: '[]',
+    } as any;
+
+    const actualizado = await service.put('p1', registro);
+
+    expect(registro.fecha_modificacion).toBeInstanceOf(Date);
+    expect(validate).toHaveBeenCalledWith(registro);
+    expect(findByIdAndUpdate).toHaveBeenCalledWith('p1', registro, {
+      new: true,
     });
-    expect(resultado.map((registro) => registro._id)).toEqual(['registro-coincidente']);
+    expect(actualizado).toEqual({ _id: 'p1', activo: false });
+  });
+
+  it('responde el error si el registro no pasa la validación', async () => {
+    validate.mockRejectedValue(new Error('unidades_interes es obligatorio'));
+
+    const respuesta = await service.put('p1', { _id: 'p1' } as any);
+
+    expect(respuesta).toBeInstanceOf(Error);
+    expect(findByIdAndUpdate).not.toHaveBeenCalled();
   });
 });

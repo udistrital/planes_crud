@@ -1,39 +1,38 @@
-import { ApiProperty } from '@nestjs/swagger'
+import { ApiProperty } from '@nestjs/swagger';
 
 export class PeriodoSeguimientoIniciativasDto {
+  _id: string;
 
-    _id: string
+  @ApiProperty()
+  fecha_inicio: Date;
 
-    @ApiProperty()
-    fecha_inicio: Date;
+  @ApiProperty()
+  fecha_fin: Date;
 
-    @ApiProperty()
-    fecha_fin: Date;
+  @ApiProperty({ required: false })
+  periodo_id: string;
 
-    @ApiProperty({ required: false })
-    periodo_id: String;
+  @ApiProperty()
+  tipo_seguimiento_id: string;
 
-    @ApiProperty()
-    tipo_seguimiento_id: String;
+  @ApiProperty()
+  activo: boolean;
 
-    @ApiProperty()
-    activo: boolean;
+  @ApiProperty()
+  unidades_interes: string;
 
-    @ApiProperty()
-    unidades_interes: string;
+  @ApiProperty()
+  planes_interes: string;
 
-    @ApiProperty()
-    planes_interes: string;
+  @ApiProperty()
+  nueva_estructura: boolean;
 
-    @ApiProperty()
-    nueva_estructura: boolean;
+  @ApiProperty()
+  usuario_modificacion: string;
 
-    @ApiProperty()
-    usuario_modificacion: string;
+  @ApiProperty()
+  readonly fecha_creacion: Date;
 
-    @ApiProperty()
-    readonly fecha_creacion: Date;
-
-    @ApiProperty()
-    fecha_modificacion: Date;
+  @ApiProperty()
+  fecha_modificacion: Date;
 }
