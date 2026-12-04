@@ -10,10 +10,10 @@ Los catálogos de **estados y tipos** (`estado-plan`, `estado-submodulo`, `tipo-
 
 | Campo | Tipo | Descripción |
 |---|---|---|
-| `catalogo` | string | Catálogo al que pertenece (`programas_pnd`, `municipios`…). Solo minúsculas, números y `_` |
+| `catalogo` | string | Catálogo al que pertenece (`productos`, `municipios`…). Solo minúsculas, números y `_` |
 | `codigo` | string | Único dentro del catálogo. **Es lo que guardan los documentos que lo usan** |
 | `nombre` | string | Lo que se muestra |
-| `padre` | string | Código del elemento del que depende, en otro catálogo (programa → sector, municipio → departamento). Vacío si no depende de nada |
+| `padre` | string | Código del elemento del que depende, en otro catálogo (indicador de producto → producto, municipio → departamento). Vacío si no depende de nada |
 | `descripcion` | string | Ayuda opcional sobre el elemento, p. ej. la definición de cada trazador presupuestal, que el formulario muestra junto al nombre. Vacía si no tiene |
 | `orden` | number | Orden de presentación |
 | `activo` | boolean | Borrado lógico. Un elemento que sale del catálogo se desactiva, no se borra, para no romper los documentos que lo usan |
@@ -25,7 +25,7 @@ Los catálogos de **estados y tipos** (`estado-plan`, `estado-submodulo`, `tipo-
 
 | Endpoint | Qué hace |
 |---|---|
-| `GET /elemento-catalogo?query=catalogo:programas_pnd,activo:true&sortby=orden` | Un catálogo completo (filtros genéricos del crud; sin `limit` trae todo) |
+| `GET /elemento-catalogo?query=catalogo:productos,activo:true&sortby=orden` | Un catálogo completo (filtros genéricos del crud; sin `limit` trae todo) |
 | `GET /elemento-catalogo?query=catalogo:municipios,padre:Cundinamarca,activo:true` | Los hijos de un elemento |
 | `GET /elemento-catalogo/:id` | Un elemento |
 | `POST /elemento-catalogo` | Crea un elemento. 409 si el código ya existe en ese catálogo |

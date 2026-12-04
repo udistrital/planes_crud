@@ -2132,7 +2132,7 @@
                     <mxGeometry height="24" width="70" x="120" y="-888" as="geometry"/>
                 </mxCell>
                 <mxCell id="elemento-catalogo" parent="1" style="shape=table;startSize=26;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#731514;strokeColor=default;rounded=0;shadow=1;fontSize=12;fontColor=#FFFFFF;" value="elemento-catalogo" vertex="1">
-                    <mxGeometry height="260" width="240" x="110" y="-508" as="geometry"/>
+                    <mxGeometry height="286" width="240" x="110" y="-508" as="geometry"/>
                 </mxCell>
                 <mxCell id="elemento-catalogo._id" parent="elemento-catalogo" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=#ffffff;strokeColor=default;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
                     <mxGeometry height="26" width="240" y="26" as="geometry"/>
@@ -2199,8 +2199,21 @@
                         <mxRectangle height="26" width="84" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="elemento-catalogo.orden" parent="elemento-catalogo" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=#ffffff;strokeColor=default;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
+                <mxCell id="elemento-catalogo.descripcion" parent="elemento-catalogo" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=#ffffff;strokeColor=default;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
                     <mxGeometry height="26" width="240" y="156" as="geometry"/>
+                </mxCell>
+                <mxCell id="elemento-catalogo.descripcion.n" parent="elemento-catalogo.descripcion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=default;" value="descripcion" vertex="1">
+                    <mxGeometry height="26" width="156" as="geometry">
+                        <mxRectangle height="26" width="156" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="elemento-catalogo.descripcion.t" parent="elemento-catalogo.descripcion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=default;" value="string" vertex="1">
+                    <mxGeometry height="26" width="84" x="156" as="geometry">
+                        <mxRectangle height="26" width="84" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="elemento-catalogo.orden" parent="elemento-catalogo" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=#ffffff;strokeColor=default;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
+                    <mxGeometry height="26" width="240" y="182" as="geometry"/>
                 </mxCell>
                 <mxCell id="elemento-catalogo.orden.n" parent="elemento-catalogo.orden" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=default;" value="orden" vertex="1">
                     <mxGeometry height="26" width="156" as="geometry">
@@ -2213,7 +2226,7 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="elemento-catalogo.activo" parent="elemento-catalogo" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=#ffffff;strokeColor=default;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
-                    <mxGeometry height="26" width="240" y="182" as="geometry"/>
+                    <mxGeometry height="26" width="240" y="208" as="geometry"/>
                 </mxCell>
                 <mxCell id="elemento-catalogo.activo.n" parent="elemento-catalogo.activo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=default;" value="activo" vertex="1">
                     <mxGeometry height="26" width="156" as="geometry">
@@ -2226,7 +2239,7 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="elemento-catalogo.fecha_creacion" parent="elemento-catalogo" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=#ffffff;strokeColor=default;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
-                    <mxGeometry height="26" width="240" y="208" as="geometry"/>
+                    <mxGeometry height="26" width="240" y="234" as="geometry"/>
                 </mxCell>
                 <mxCell id="elemento-catalogo.fecha_creacion.n" parent="elemento-catalogo.fecha_creacion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=default;" value="fecha_creacion" vertex="1">
                     <mxGeometry height="26" width="156" as="geometry">
@@ -2239,7 +2252,7 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="elemento-catalogo.fecha_modificacion" parent="elemento-catalogo" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=#ffffff;strokeColor=default;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
-                    <mxGeometry height="26" width="240" y="234" as="geometry"/>
+                    <mxGeometry height="26" width="240" y="260" as="geometry"/>
                 </mxCell>
                 <mxCell id="elemento-catalogo.fecha_modificacion.n" parent="elemento-catalogo.fecha_modificacion" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=default;" value="fecha_modificacion" vertex="1">
                     <mxGeometry height="26" width="156" as="geometry">
@@ -2260,8 +2273,8 @@
                         </Array>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="ini-nota-elemento-catalogo" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;dashed=1;fontSize=11;align=left;spacingLeft=8;spacingRight=8;" value="Colección general: todos los catálogos en una sola colección (procesos, sectores, programas, productos, municipios, riesgos…).&lt;br&gt;&lt;br&gt;• Único: catalogo + codigo. Índice: catalogo + padre.&lt;br&gt;• padre = código del elemento del que depende, en otro catálogo (programa → sector).&lt;br&gt;• Los proyectos guardan el código, no el _id. La plantilla nombra el catálogo en subgrupo-detalle.dato.catalogo." vertex="1">
-                    <mxGeometry height="136" width="300" x="80" y="-230" as="geometry"/>
+                <mxCell id="ini-nota-elemento-catalogo" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;dashed=1;fontSize=11;align=left;spacingLeft=8;spacingRight=8;" value="Colección general: todos los catálogos en una sola colección (procesos, productos, indicadores de producto, municipios, riesgos…).&lt;br&gt;&lt;br&gt;• Único: catalogo + codigo. Índice: catalogo + padre.&lt;br&gt;• padre = código del elemento del que depende, en otro catálogo (indicador de producto → producto, municipio → departamento).&lt;br&gt;• descripcion = ayuda opcional del elemento (p. ej. la definición de un trazador presupuestal).&lt;br&gt;• Las iniciativas guardan el código, no el _id. La plantilla nombra el catálogo en subgrupo-detalle.dato.catalogo." vertex="1">
+                    <mxGeometry height="166" width="300" x="80" y="-200" as="geometry"/>
                 </mxCell>
                 <mxCell id="Xw-TzfSijW7xqWRWE2xC-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=11;" value="SIN USO" vertex="1">
                     <mxGeometry height="24" width="70" x="1490" y="-1040" as="geometry"/>
