@@ -32,10 +32,19 @@ export class PlanDto{
     readonly aplicativo_id: string;
 
     @ApiProperty()
+    readonly responsable: string;
+
+    @ApiProperty({ required: false })
+    readonly responsable_nombre: string;
+
+    @ApiProperty()
     activo: boolean;
 
     @ApiProperty()
     readonly estado_plan_id : string;
+
+    @ApiProperty({ required: false })
+    readonly motivo_rechazo: string;
 
     @ApiProperty()
     readonly padre_plan_id : string;
