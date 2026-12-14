@@ -34,11 +34,20 @@ export class Plan {
     @Prop({required: true })
     aplicativo_id: string
 
+    @Prop({required: false })
+    responsable: string
+
+    @Prop({required: false })
+    responsable_nombre: string
+
     @Prop({required: true })
     activo: boolean
 
     @Prop({required: false })
     estado_plan_id: string
+
+    @Prop({required: false })
+    motivo_rechazo: string
 
     @Prop({required: false })
     padre_plan_id: string
