@@ -45,7 +45,6 @@ Hay un documento por iniciativa y submódulo (índice único `plan_id + submodul
 Catálogo de estados de submódulo con el color del semáforo: `nombre`, `descripcion`, `codigo_abreviacion` (único), `color` (`#RRGGBB`) y `activo`.
 
 - **Endpoints:** `POST`, `GET` (con filtros), `GET /:id` y `PUT /:id`.
-- **Siembra:** los registros iniciales se crean con `database local/construccion-proyecto-inversion/cargar-estados.js`.
 
 ## Diferencias con los módulos antiguos (solo en estos módulos)
 

@@ -34,16 +34,6 @@ Los catálogos de **estados y tipos** (`estado-plan`, `estado-submodulo`, `tipo-
 
 Como `estado-submodulo` y `submodulo-iniciativa`, responde con el código HTTP real y el sobre `{ Success, Status, Message, Data }`.
 
-## Carga
-
-Los catálogos se extraen del instrumento de formulación (Anexo 1) y se cargan con los scripts de `database local/`:
-
-```bash
-node catalogos/extraer-catalogos.js                                  # Excel -> catalogos/*.json
-node construccion-proyecto-inversion/cargar-catalogos.js --ejecutar  # catalogos/*.json -> /elemento-catalogo
-```
-
-`cargar-catalogos.js` compara con lo que ya hay: crea lo nuevo, actualiza lo cambiado y desactiva lo que ya no está en el archivo. Envía lotes de menos de 100 KB, que es el límite del cuerpo de las peticiones del crud.
 
 ## Pruebas
 
