@@ -1,12 +1,9 @@
 <mxfile host="65bd71144e" pages="2">
     <diagram name="planes" id="planes">
-        <mxGraphModel dx="1172" dy="1913" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="728" dy="1459" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;strokeColor=none;" value="planes" vertex="1">
-                    <mxGeometry height="30" width="80" x="10" y="-1090" as="geometry"/>
-                </mxCell>
                 <mxCell id="tipo-plan" parent="1" style="shape=table;startSize=26;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#731514;strokeColor=default;rounded=0;shadow=1;fontSize=12;fontColor=#FFFFFF;" value="tipo-plan" vertex="1">
                     <mxGeometry height="208" width="220" x="460" y="-486" as="geometry"/>
                 </mxCell>
@@ -237,12 +234,12 @@
                 <mxCell id="plan.responsable" parent="plan" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=#ffffff;strokeColor=default;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
                     <mxGeometry height="25" width="240" y="276" as="geometry"/>
                 </mxCell>
-                <mxCell id="plan.responsable.n" parent="plan.responsable" style="shape=partialRectangle;connectable=0;fillColor=#d5e8d4;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=#82b366;" value="responsable" vertex="1">
+                <mxCell id="plan.responsable.n" parent="plan.responsable" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=#82b366;" value="responsable" vertex="1">
                     <mxGeometry height="25" width="148" as="geometry">
                         <mxRectangle height="25" width="148" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="plan.responsable.t" parent="plan.responsable" style="shape=partialRectangle;connectable=0;fillColor=#d5e8d4;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=#82b366;" value="string" vertex="1">
+                <mxCell id="plan.responsable.t" parent="plan.responsable" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=#82b366;" value="string" vertex="1">
                     <mxGeometry height="25" width="92" x="148" as="geometry">
                         <mxRectangle height="25" width="92" as="alternateBounds"/>
                     </mxGeometry>
@@ -250,12 +247,12 @@
                 <mxCell id="plan.responsable_nombre" parent="plan" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=#ffffff;strokeColor=default;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
                     <mxGeometry height="25" width="240" y="301" as="geometry"/>
                 </mxCell>
-                <mxCell id="plan.responsable_nombre.n" parent="plan.responsable_nombre" style="shape=partialRectangle;connectable=0;fillColor=#d5e8d4;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=#82b366;" value="responsable_nombre" vertex="1">
+                <mxCell id="plan.responsable_nombre.n" parent="plan.responsable_nombre" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=#82b366;" value="responsable_nombre" vertex="1">
                     <mxGeometry height="25" width="148" as="geometry">
                         <mxRectangle height="25" width="148" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="plan.responsable_nombre.t" parent="plan.responsable_nombre" style="shape=partialRectangle;connectable=0;fillColor=#d5e8d4;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=#82b366;" value="string" vertex="1">
+                <mxCell id="plan.responsable_nombre.t" parent="plan.responsable_nombre" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=#82b366;" value="string" vertex="1">
                     <mxGeometry height="25" width="92" x="148" as="geometry">
                         <mxRectangle height="25" width="92" as="alternateBounds"/>
                     </mxGeometry>
@@ -276,12 +273,12 @@
                 <mxCell id="plan.motivo_rechazo" parent="plan" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=#ffffff;strokeColor=default;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
                     <mxGeometry height="25" width="240" y="351" as="geometry"/>
                 </mxCell>
-                <mxCell id="plan.motivo_rechazo.n" parent="plan.motivo_rechazo" style="shape=partialRectangle;connectable=0;fillColor=#d5e8d4;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=#82b366;" value="motivo_rechazo" vertex="1">
+                <mxCell id="plan.motivo_rechazo.n" parent="plan.motivo_rechazo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=#82b366;" value="motivo_rechazo" vertex="1">
                     <mxGeometry height="25" width="148" as="geometry">
                         <mxRectangle height="25" width="148" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="plan.motivo_rechazo.t" parent="plan.motivo_rechazo" style="shape=partialRectangle;connectable=0;fillColor=#d5e8d4;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=#82b366;" value="string" vertex="1">
+                <mxCell id="plan.motivo_rechazo.t" parent="plan.motivo_rechazo" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=#82b366;" value="string" vertex="1">
                     <mxGeometry height="25" width="92" x="148" as="geometry">
                         <mxRectangle height="25" width="92" as="alternateBounds"/>
                     </mxGeometry>
@@ -996,12 +993,12 @@
                 <mxCell id="periodo-seguimiento.periodo_id" parent="periodo-seguimiento" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=#ffffff;strokeColor=default;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;html=1;" value="" vertex="1">
                     <mxGeometry height="26" width="218" y="104" as="geometry"/>
                 </mxCell>
-                <mxCell id="periodo-seguimiento.periodo_id.n" parent="periodo-seguimiento.periodo_id" style="shape=partialRectangle;connectable=0;fillColor=#d5e8d4;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=#82b366;" value="periodo_id" vertex="1">
+                <mxCell id="periodo-seguimiento.periodo_id.n" parent="periodo-seguimiento.periodo_id" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=#82b366;" value="periodo_id" vertex="1">
                     <mxGeometry height="26" width="135" as="geometry">
                         <mxRectangle height="26" width="135" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="periodo-seguimiento.periodo_id.t" parent="periodo-seguimiento.periodo_id" style="shape=partialRectangle;connectable=0;fillColor=#d5e8d4;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=#82b366;" value="string" vertex="1">
+                <mxCell id="periodo-seguimiento.periodo_id.t" parent="periodo-seguimiento.periodo_id" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;spacingLeft=6;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;strokeColor=#82b366;" value="string" vertex="1">
                     <mxGeometry height="26" width="83" x="135" as="geometry">
                         <mxRectangle height="26" width="83" as="alternateBounds"/>
                     </mxGeometry>
@@ -1792,7 +1789,7 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="note" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;roundedPerimeter=1;shadow=0;" value="Etiqueta extraída de parametros_crud." vertex="1">
-                    <mxGeometry height="60" width="120" x="2500" y="-280" as="geometry"/>
+                    <mxGeometry height="60" width="120" x="2510" y="-274" as="geometry"/>
                 </mxCell>
                 <mxCell id="e0" edge="1" parent="1" source="tipo-plan._id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=default;" target="plan.tipo_plan_id">
                     <mxGeometry relative="1" as="geometry"/>
@@ -1844,7 +1841,7 @@
                 <mxCell id="Oy4vwM4eirSoLw-_qryK-8" edge="1" parent="1" source="plan._id" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;strokeColor=default;" target="seguimiento.plan_id">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="Oy4vwM4eirSoLw-_qryK-9" edge="1" parent="1" source="periodo-seguimiento.periodo_id" style="edgeStyle=none;html=1;exitX=0.991;exitY=0.254;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;dashed=1;strokeColor=#b85450;exitPerimeter=0;fillColor=#f8cecc;" target="note">
+                <mxCell id="Oy4vwM4eirSoLw-_qryK-9" edge="1" parent="1" source="periodo-seguimiento.periodo_id" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=none;endFill=0;dashed=1;strokeColor=#b85450;fillColor=#f8cecc;" target="note">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="2510" y="-318" as="targetPoint"/>
                     </mxGeometry>
@@ -1982,9 +1979,6 @@
                         <mxRectangle height="26" width="84" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="submodulo-iniciativa.nuevo" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;" value="NUEVO" vertex="1">
-                    <mxGeometry height="24" width="70" x="110" y="-538" as="geometry"/>
-                </mxCell>
                 <mxCell id="estado-submodulo" parent="1" style="shape=table;startSize=26;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#731514;strokeColor=default;rounded=0;shadow=1;fontSize=12;fontColor=#FFFFFF;" value="estado-submodulo" vertex="1">
                     <mxGeometry height="234" width="220" x="120" y="-854" as="geometry"/>
                 </mxCell>
@@ -2092,9 +2086,6 @@
                         <mxRectangle height="26" width="84" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="estado-submodulo.nuevo" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;" value="NUEVO" vertex="1">
-                    <mxGeometry height="24" width="70" x="440" y="-918" as="geometry"/>
-                </mxCell>
                 <mxCell id="ini-r1" edge="1" parent="1" source="plan._id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;strokeColor=#000000;strokeWidth=1;fillColor=#f8cecc;" target="submodulo-iniciativa.plan_id" value="">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
@@ -2126,10 +2117,7 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="nota-autorreferencias" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=8;spacingRight=8;" value="Relaciones dentro de la misma colección (no se dibujan):&lt;br&gt;• plan.formato_id → plan (la plantilla, formato: true)&lt;br&gt;• plan.padre_plan_id y plan.arbol_padre_id → plan&lt;br&gt;• subgrupo.padre → plan (primer nivel) o subgrupo&lt;br&gt;• subgrupo.hijos → subgrupo (en orden)&lt;br&gt;• subgrupo.ref → subgrupo de la plantilla de la que se copió" vertex="1">
-                    <mxGeometry height="120" width="310" x="10" y="-1060" as="geometry"/>
-                </mxCell>
-                <mxCell id="elemento-catalogo.nuevo" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=11;" value="NUEVO" vertex="1">
-                    <mxGeometry height="24" width="70" x="120" y="-888" as="geometry"/>
+                    <mxGeometry height="120" width="310" x="10" y="-1086" as="geometry"/>
                 </mxCell>
                 <mxCell id="elemento-catalogo" parent="1" style="shape=table;startSize=26;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#731514;strokeColor=default;rounded=0;shadow=1;fontSize=12;fontColor=#FFFFFF;" value="elemento-catalogo" vertex="1">
                     <mxGeometry height="286" width="240" x="110" y="-508" as="geometry"/>
@@ -2273,11 +2261,8 @@
                         </Array>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="ini-nota-elemento-catalogo" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;dashed=1;fontSize=11;align=left;spacingLeft=8;spacingRight=8;" value="Colección general: todos los catálogos en una sola colección (procesos, productos, indicadores de producto, municipios, riesgos…).&lt;br&gt;&lt;br&gt;• Único: catalogo + codigo. Índice: catalogo + padre.&lt;br&gt;• padre = código del elemento del que depende, en otro catálogo (indicador de producto → producto, municipio → departamento).&lt;br&gt;• descripcion = ayuda opcional del elemento (p. ej. la definición de un trazador presupuestal).&lt;br&gt;• Las iniciativas guardan el código, no el _id. La plantilla nombra el catálogo en subgrupo-detalle.dato.catalogo." vertex="1">
+                <mxCell id="ini-nota-elemento-catalogo" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;dashed=1;fontSize=11;align=left;spacingLeft=8;spacingRight=8;" value="Colección general: todos los catálogos en una sola colección (procesos, productos, indicadores de producto, municipios, riesgos…).&lt;br&gt;&lt;br&gt;• Único: catalogo + codigo. Índice: catalogo + padre.&lt;br&gt;• padre = código del elemento del que depende, en otro catálogo (indicador de producto → producto, municipio → departamento).&lt;br&gt;• descripcion = ayuda opcional del elemento (p. ej. la definición de un trazador presupuestal).&lt;br&gt;• Las iniciativas guardan el código, no el _id. La plantilla nombra el catálogo en subgrupo-detalle.dato.catalogo." vertex="1">
                     <mxGeometry height="166" width="300" x="80" y="-200" as="geometry"/>
-                </mxCell>
-                <mxCell id="Xw-TzfSijW7xqWRWE2xC-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=11;" value="SIN USO" vertex="1">
-                    <mxGeometry height="24" width="70" x="1490" y="-1040" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
