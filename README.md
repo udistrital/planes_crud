@@ -4,6 +4,7 @@ Repositorio para el api CRUD para el manejo de planes del sistema de planeación
 ## Documentación funcional
 
 - [Orden de los elementos del formato](documentacion/orden-formato.md)
+- [Cambios parciales de un plan (`PATCH /plan/:id`)](documentacion/plan-cambios-parciales.md)
 
 ## Especificaciones Técnicas
 ### Tecnologías Implementadas y Versiones
