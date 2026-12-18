@@ -21,7 +21,7 @@ interface ErrorTraducido {
  * Responde cualquier error con el sobre { Success, Status, Message, Data } y el
  * código HTTP real, a diferencia de la mayoría de los módulos del crud, que responden
  * 200 aunque fallen. Se aplica con @UseFilters en los controladores de
- * submodulo-iniciativa, estado-submodulo y elemento-catalogo.
+ * submodulo-iniciativa, estado-submodulo y elemento-catalogo, y en PATCH /plan/:id.
  */
 @Catch()
 export class RespuestaExcepcionFilter implements ExceptionFilter {

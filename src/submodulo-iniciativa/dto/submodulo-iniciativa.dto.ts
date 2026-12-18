@@ -24,7 +24,7 @@ export class ObservacionDto {
 export class AgregarObservacionDto extends ObservacionDto {
   @ApiPropertyOptional({
     description:
-      'Si se envía, el estado del submódulo cambia en la misma operación (p. ej. a "Con observaciones").',
+      'Si se envía, el estado del submódulo cambia en la misma operación (p. ej. a "Con observaciones") y su versión aumenta.',
   })
   readonly estado_submodulo_id?: string;
 }

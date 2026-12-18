@@ -1,7 +1,11 @@
-import { Query, Controller, Get, Post, Put, Delete, Res, HttpStatus, Body, Param, NotFoundException, HttpException } from '@nestjs/common';
+import { Query, Controller, Get, Post, Put, Patch, Delete, Res, HttpStatus, Body, Param, NotFoundException, HttpException, UseFilters } from '@nestjs/common';
 import { PlanDto } from "./dto/plan.dto";
+import { CambiosPlanDto } from './dto/cambios-plan.dto';
 import { PlanService } from "./plan.service";
+import { Plan } from './schemas/plan.schema';
 import { FilterDto } from '../filters/dto/filter.dto';
+import { Respuesta, respuestaExitosa } from '../comun/respuesta';
+import { RespuestaExcepcionFilter } from '../comun/respuesta-excepcion.filter';
 import { SubgrupoService } from "../subgrupo/subgrupo.service"
 import { HttpErrorByCode } from '@nestjs/common/utils/http-error-by-code.util';
 import { ApiTags } from '@nestjs/swagger';
@@ -84,6 +88,16 @@ export class PlanController {
         Success: true
       });
     }
+  }
+
+  /**
+   * Cambia solo los campos enviados. Con estado_plan_id_actual es condicional: si el plan ya no está
+   * en ese estado responde 409 sin cambiar nada. Responde con el código HTTP real.
+   */
+  @Patch('/:id')
+  @UseFilters(RespuestaExcepcionFilter)
+  async modificar(@Param('id') id: string, @Body() dto: CambiosPlanDto): Promise<Respuesta<Plan>> {
+    return respuestaExitosa(await this.planService.modificar(id, dto), HttpStatus.OK, 'Update successful');
   }
 
   @Put('/delete_plan/:id')

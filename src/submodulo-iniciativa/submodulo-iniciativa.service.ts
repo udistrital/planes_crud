@@ -107,9 +107,11 @@ export class SubmoduloIniciativaService {
   }
 
   /**
-   * Agrega una observación al historial con la fecha del servidor. No cambia
-   * `version`: un comentario no choca con quien está editando los datos. Si se
-   * envía estado_submodulo_id, el estado cambia en la misma operación atómica.
+   * Agrega una observación al historial con la fecha del servidor. Si se envía
+   * estado_submodulo_id, el estado cambia y `version` aumenta en la misma
+   * operación atómica: así un cambio hecho sobre la versión anterior (p. ej. una
+   * aprobación) responde 409 en lugar de dejar sin efecto la observación. Sin
+   * estado, la versión no cambia.
    */
   async agregarObservacion(
     id: string,
@@ -121,6 +123,7 @@ export class SubmoduloIniciativaService {
     const estado = this.estadoOpcional(dto?.estado_submodulo_id);
     if (estado) {
       cambios.$set = { estado_submodulo_id: estado };
+      cambios.$inc = { version: 1 };
     }
 
     const actualizada = await this.modelo

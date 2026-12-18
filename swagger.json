@@ -168,6 +168,37 @@
                     "plan"
                 ]
             },
+            "patch": {
+                "operationId": "PlanController_modificar",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "required": true,
+                        "in": "path",
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CambiosPlanDto"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": ""
+                    }
+                },
+                "tags": [
+                    "plan"
+                ]
+            },
             "delete": {
                 "operationId": "PlanController_delete",
                 "parameters": [
@@ -3423,6 +3454,27 @@
                     "fecha_modificacion"
                 ]
             },
+            "CambiosPlanDto": {
+                "type": "object",
+                "properties": {
+                    "estado_plan_id_actual": {
+                        "type": "string",
+                        "description": "Si se envía, el plan cambia solo si su estado_plan_id sigue siendo este; si no, responde 409 sin cambiar nada."
+                    },
+                    "estado_plan_id": {
+                        "type": "string"
+                    },
+                    "motivo_rechazo": {
+                        "type": "string"
+                    },
+                    "nombre": {
+                        "type": "string"
+                    },
+                    "documento_id": {
+                        "type": "string"
+                    }
+                }
+            },
             "TipoPlanDto": {
                 "type": "object",
                 "properties": {
@@ -4107,7 +4159,7 @@
                     },
                     "estado_submodulo_id": {
                         "type": "string",
-                        "description": "Si se envía, el estado del submódulo cambia en la misma operación (p. ej. a \"Con observaciones\")."
+                        "description": "Si se envía, el estado del submódulo cambia en la misma operación (p. ej. a \"Con observaciones\") y su versión aumenta."
                     }
                 },
                 "required": [

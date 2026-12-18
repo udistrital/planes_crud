@@ -79,7 +79,7 @@ export class SubmoduloIniciativaController {
     );
   }
 
-  /** Agrega una observación al historial del submódulo (no cambia su versión). */
+  /** Agrega una observación al historial del submódulo; si cambia su estado, también su versión. */
   @Post(':id/observaciones')
   @HttpCode(HttpStatus.CREATED)
   async agregarObservacion(

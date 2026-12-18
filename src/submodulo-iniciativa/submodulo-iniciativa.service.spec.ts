@@ -121,7 +121,7 @@ describe('SubmoduloIniciativaService', () => {
       ...parcial,
     });
 
-    it('la agrega al historial con fecha, sin tocar la versión', async () => {
+    it('sin estado, la agrega al historial con fecha y no toca la versión', async () => {
       const actualizada = { _id: 'a' };
       modelo.findByIdAndUpdate.mockReturnValue(consulta(actualizada));
 
@@ -143,7 +143,7 @@ describe('SubmoduloIniciativaService', () => {
       expect(opciones).toEqual({ new: true, runValidators: true });
     });
 
-    it('cambia el estado en la misma operación si se envía', async () => {
+    it('si se envía el estado, lo cambia y sube la versión en la misma operación', async () => {
       modelo.findByIdAndUpdate.mockReturnValue(consulta({ _id: 'a' }));
 
       await servicio.agregarObservacion(
@@ -155,6 +155,7 @@ describe('SubmoduloIniciativaService', () => {
       expect(cambios.$set).toEqual({
         estado_submodulo_id: 'con-observaciones',
       });
+      expect(cambios.$inc).toEqual({ version: 1 });
     });
 
     it('guarda solo texto, rol, usuario, su nombre y fecha aunque lleguen otros campos', async () => {
